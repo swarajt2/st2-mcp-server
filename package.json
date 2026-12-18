@@ -1,0 +1,46 @@
+{
+  "name": "st2-mcp-server",
+  "mcpName": "io.github.swarajt2/st2-mcp-server",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server exposing ST2's 5 Apify Actors (LLM Markdown, Email/Domain Hygiene, Website Contact & Tech Stack, IndiaBiz GSTIN/PAN/IFSC, Bulk SEO Auditor) and 3 RapidAPI Edge Micro-APIs.",
+  "type": "module",
+  "main": "./src/index.js",
+  "bin": {
+    "st2-mcp-server": "./src/index.js"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE",
+    "server.json",
+    "glama.json"
+  ],
+  "scripts": {
+    "start": "node ./src/index.js",
+    "check": "node --check ./src/index.js && node --check ./src/tools.js"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "apify",
+    "ai-agents",
+    "llm",
+    "rag",
+    "seo",
+    "india-gst"
+  ],
+  "author": "ST2 (swarajt2)",
+  "license": "MIT",
+  "homepage": "https://github.com/swarajt2/st2-mcp-server",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/swarajt2/st2-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/swarajt2/st2-mcp-server/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
