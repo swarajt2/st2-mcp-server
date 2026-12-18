@@ -1,5 +1,7 @@
 # st2-mcp-server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-swarajt2-st2-mcp-server-975a79d3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-swarajt2-st2-mcp-server-975a79d3)
+
 [![npm](https://img.shields.io/npm/v/st2-mcp-server.svg)](https://www.npmjs.com/package/st2-mcp-server)
 
 A **zero-dependency Node.js Model Context Protocol (MCP) server** (`stdio` + `npx`) exposing **15 AI-ready tools** backed by ST2's **5 live Apify Actors** (bulk workloads) and **3 live RapidAPI Edge Workers** (low-latency real-time calls).
