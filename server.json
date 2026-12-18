@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.swarajt2/st2-mcp-server",
+  "description": "Zero-dependency MCP server for LLM web-to-Markdown, email MX/SPF/DMARC verification, B2B tech-stack enrichment, bulk SEO audits, and India GSTIN/PAN/IFSC/UPI utilities.",
+  "repository": {
+    "url": "https://github.com/swarajt2/st2-mcp-server",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "st2-mcp-server",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "APIFY_TOKEN",
+          "description": "Apify API token for bulk Actor tools (optional if using only RapidAPI tools).",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "RAPIDAPI_KEY",
+          "description": "RapidAPI key for real-time CleanMD, MailGuard, and IndiaBiz edge APIs (optional if using only Apify tools).",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
