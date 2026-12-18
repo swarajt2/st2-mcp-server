@@ -1,5 +1,7 @@
 # st2-mcp-server
 
+[![npm](https://img.shields.io/npm/v/st2-mcp-server.svg)](https://www.npmjs.com/package/st2-mcp-server)
+
 A **zero-dependency Node.js Model Context Protocol (MCP) server** (`stdio` + `npx`) exposing **15 AI-ready tools** backed by ST2's **5 live Apify Actors** (bulk workloads) and **3 live RapidAPI Edge Workers** (low-latency real-time calls).
 
 - **Zero npm runtime dependencies** — pure Node.js `>=18` (`fetch`, `node:readline`).
@@ -16,7 +18,7 @@ A **zero-dependency Node.js Model Context Protocol (MCP) server** (`stdio` + `np
 npx -y st2-mcp-server
 ```
 
-Or run directly from GitHub before npm propagation:
+Or run directly from GitHub:
 
 ```bash
 npx -y github:swarajt2/st2-mcp-server
@@ -39,7 +41,7 @@ Add to `~/Library/Application Support/Claude/claude_desktop_config.json` (macOS)
   "mcpServers": {
     "st2-tools": {
       "command": "npx",
-      "args": ["-y", "github:swarajt2/st2-mcp-server"],
+      "args": ["-y", "st2-mcp-server"],
       "env": {
         "APIFY_TOKEN": "apify_api_xxx",
         "RAPIDAPI_KEY": "your_rapidapi_key"
@@ -58,7 +60,7 @@ Add to `~/.cursor/mcp.json` or `.cursor/mcp.json` in your project:
   "mcpServers": {
     "st2-tools": {
       "command": "npx",
-      "args": ["-y", "github:swarajt2/st2-mcp-server"],
+      "args": ["-y", "st2-mcp-server"],
       "env": {
         "APIFY_TOKEN": "apify_api_xxx",
         "RAPIDAPI_KEY": "your_rapidapi_key"
@@ -78,7 +80,7 @@ Add to `.vscode/mcp.json`:
     "st2-tools": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "github:swarajt2/st2-mcp-server"],
+      "args": ["-y", "st2-mcp-server"],
       "env": {
         "APIFY_TOKEN": "${input:apify_token}",
         "RAPIDAPI_KEY": "${input:rapidapi_key}"
