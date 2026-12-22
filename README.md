@@ -1,6 +1,6 @@
 # st2-mcp-server
 
-[![npm](https://img.shields.io/npm/v/st2-mcp-server.svg)](https://www.npmjs.com/package/st2-mcp-server)
+[![npm](https://img.shields.io/npm/v/st2-mcp-server.svg)](https://www.npmjs.com/package/st2-mcp-server) [![M8ven Score](https://m8ven.ai/badge/mcp/swarajt2/st2-mcp-server)](https://m8ven.ai/mcp/swarajt2/st2-mcp-server?s=readme)
 
 A **zero-dependency Node.js Model Context Protocol (MCP) server** (`stdio` + `npx`) exposing **15 AI-ready tools** backed by ST2's **5 live Apify Actors** (bulk workloads) and **3 live RapidAPI Edge Workers** (low-latency real-time calls).
 
